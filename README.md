@@ -1,5 +1,5 @@
-# HSI-ARIMA
-: Turning Point Forecasting for Hong Kong Stocks
+```text
+# HSI-ARIMA: Turning Point Forecasting for Hong Kong Stocks
 
 This repository contains a full R workflow for screening and forecasting Hong Kong-listed stocks using a combination of technical filters, volatility & concentration metrics, and ARIMA turning-point prediction.
 
@@ -59,7 +59,7 @@ Expected minor correction mid-April, then sustained uptrend into May.
 This illustrates how the workflow combines quantitative modeling (ARIMA validation) with market logic (support/resistance, earnings drift, sector risks).
 
 ⚙️ Repo Structure
-```text
+
 	HSI-ARIMA/
 	├── data/                # Input CSVs (initial list, labeled stocks)
 	├── R/                   # Core functions (screening, ARIMA helpers)
@@ -69,7 +69,7 @@ This illustrates how the workflow combines quantitative modeling (ARIMA validati
 	├── output/              # Generated results (tables, forecasts)
 	├── figs/                # Diagnostic plots (ACF, PACF, residuals)
 	└── README.md
-```
+
 🚀 Getting Started
 1. Clone repo & open in RStudio.
 2. Install dependencies:
@@ -84,3 +84,4 @@ This illustrates how the workflow combines quantitative modeling (ARIMA validati
 ~ Recursive validation ensures robustness (not just in-sample fit).
 ~ Turning-point framing is more aligned with trading strategies than raw regression.
 ~ Modular design lets you swap tickers, redefine candidate sets, or extend loss functions easily.
+```
